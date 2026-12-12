@@ -250,3 +250,9 @@ td.num,th.num{text-align:center;font-variant-numeric:tabular-nums;white-space:no
 .lg-b{background:#8EA0D6}
 .content-grid>*,.grid>*{min-width:0}.prose{overflow-wrap:anywhere}
 .figure img{display:block;width:100%;height:auto;border-radius:var(--r-sm);background:#fff}
+.video{margin:1.4rem 0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1rem}
+.video video{display:block;width:100%;height:auto;border-radius:var(--r-sm);background:#000}
+.video.v-vert video{max-width:360px;margin-inline:auto}
+.video figcaption{font-size:var(--t-xs);color:var(--ink-2);margin-top:.6rem}
+.vthumb{width:100%;height:180px;object-fit:cover;border-radius:var(--r-sm);margin-bottom:.6rem}
+.chapters li span{font-variant-numeric:tabular-nums;margin-inline-end:.5rem}

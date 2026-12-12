@@ -249,3 +249,4 @@ td.num,th.num{text-align:center;font-variant-numeric:tabular-nums;white-space:no
 .lg-a,.lg-b{display:inline-block;width:18px;height:4px;border-radius:2px;background:#E2A93B;margin-inline-start:.6rem}
 .lg-b{background:#8EA0D6}
 .content-grid>*,.grid>*{min-width:0}.prose{overflow-wrap:anywhere}
+.figure img{display:block;width:100%;height:auto;border-radius:var(--r-sm);background:#fff}

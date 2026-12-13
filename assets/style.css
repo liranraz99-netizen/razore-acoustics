@@ -256,3 +256,5 @@ td.num,th.num{text-align:center;font-variant-numeric:tabular-nums;white-space:no
 .video figcaption{font-size:var(--t-xs);color:var(--ink-2);margin-top:.6rem}
 .vthumb{width:100%;height:180px;object-fit:cover;border-radius:var(--r-sm);margin-bottom:.6rem}
 .chapters li span{font-variant-numeric:tabular-nums;margin-inline-end:.5rem}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
